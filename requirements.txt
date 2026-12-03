@@ -1,0 +1,14 @@
+# WinTune build requirements (informational; Rust does not use pip-style requirements files).
+# Run setup.bat to install everything below automatically.
+
+# Tools (installed by setup.bat via winget):
+Rustlang.Rustup                       # Rust compiler + cargo (stable, MSVC toolchain)
+Microsoft.AppInstaller (winget)       # Needed by the Apps tab; preinstalled on current Windows 10/11
+Microsoft.VisualStudio.2022.BuildTools  # MSVC C++ build tools + Windows SDK (required linker)
+
+# Crates (downloaded automatically by cargo on first build; listed in Cargo.toml):
+eframe 0.29
+winreg 0.52
+serde 1
+serde_json 1
+sysinfo 0.30
